@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090d18">
+<title>WYZEN CYBER LAB</title>
+<style>
+:root{color-scheme:dark;--bg:#090d18;--panel:#111a2b;--line:#26334a;--muted:#9aabc4;--text:#edf4ff;--accent:#65e0c2}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 15% 0%,#18334a 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.6 system-ui,sans-serif}
+main{max-width:1050px;margin:auto;padding:32px 18px 70px}.top{display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap}.mark{font-weight:800;letter-spacing:.16em;color:var(--accent);font-size:.8rem}.pill{border:1px solid var(--line);border-radius:99px;padding:6px 12px;color:var(--muted);font-size:.78rem}
+h1{font-size:clamp(2.3rem,8vw,5rem);line-height:1.02;letter-spacing:-.06em;margin:55px 0 14px}h1 span{color:var(--accent)}.intro{color:var(--muted);max-width:680px;font-size:1.08rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin:30px 0}.card{background:linear-gradient(145deg,#142137,#0e1625);border:1px solid var(--line);border-radius:18px;padding:20px}.card h2{font-size:1.05rem;margin:0 0 8px}.card p{color:var(--muted);font-size:.92rem;margin:0 0 15px}.links{display:flex;flex-wrap:wrap;gap:10px}.link{display:inline-block;color:var(--accent);text-decoration:none;border:1px solid #315b5a;border-radius:10px;padding:8px 11px;font-size:.9rem}.link:hover{background:#173b3a}h2.section{margin:42px 0 12px}.note{border-left:3px solid var(--accent);padding:12px 16px;background:#102126;color:#c9e9e2;border-radius:0 12px 12px 0}.foot{margin-top:50px;color:var(--muted);font-size:.82rem}
+</style></head>
+<body><main>
+<div class="top"><div class="mark">WYZEN / SECURITY RESEARCH</div><div class="pill">LABORATÓRIO PESSOAL · V1.0</div></div>
+<h1>WYZEN<br><span>CYBER LAB</span></h1>
+<p class="intro">Centro de aprendizagem prática em OSINT, Linux, redes, análise forense e cibersegurança defensiva. Preparado para acompanhar o teu percurso a partir do Android.</p>
+<div class="note">Regra do laboratório: utiliza apenas os teus próprios dispositivos, contas, ficheiros e domínios, ou sistemas para os quais tenhas autorização explícita.</div>
+<h2 class="section">Áreas de trabalho</h2>
+<div class="grid">
+<section class="card"><h2>01 / OSINT</h2><p>Fontes abertas, investigação de domínios, usernames públicos e validação de informação.</p><div class="links"><a class="link" href="https://osintframework.com/">OSINT Framework</a><a class="link" href="https://github.com/sherlock-project/sherlock">Sherlock</a></div></section>
+<section class="card"><h2>02 / Redes</h2><p>DNS, endereços IP, conexões e diagnóstico de redes sob teu controlo.</p><div class="links"><a class="link" href="https://github.com/emanuelef/PCAPdroid">PCAPdroid</a><a class="link" href="https://www.wireshark.org/">Wireshark</a></div></section>
+<section class="card"><h2>03 / Linux + Android</h2><p>Terminal, Python, Git, SSH e ambiente Termux para aprendizagem móvel.</p><div class="links"><a class="link" href="https://f-droid.org/packages/com.termux/">Termux</a><a class="link" href="https://connectbot.org/">ConnectBot</a></div></section>
+<section class="card"><h2>04 / Forense</h2><p>Metadados, hashes, integridade e preservação de evidências digitais.</p><div class="links"><a class="link" href="https://exiftool.org/">ExifTool</a><a class="link" href="https://gchq.github.io/CyberChef/">CyberChef</a></div></section>
+<section class="card"><h2>05 / Web + APIs</h2><p>HTTP, HTTPS, certificados, cabeçalhos e práticas seguras de desenvolvimento.</p><div class="links"><a class="link" href="https://developer.mozilla.org/en-US/docs/Web/HTTP">HTTP Guide</a><a class="link" href="https://urlscan.io/">URLScan</a></div></section>
+<section class="card"><h2>06 / Threat Intel</h2><p>Reputação de IPs, URLs e indicadores públicos de ameaças.</p><div class="links"><a class="link" href="https://www.virustotal.com/">VirusTotal</a><a class="link" href="https://www.abuseipdb.com/">AbuseIPDB</a></div></section>
+</div>
+<h2 class="section">Documentação do laboratório</h2>
+<div class="links">
+<a class="link" href="docs/ANDROID-TERMUX.md">Configurar Android</a>
+<a class="link" href="docs/FERRAMENTAS.md">Catálogo completo</a>
+<a class="link" href="docs/REGRAS-DE-UTILIZACAO.md">Regras de utilização</a>
+<a class="link" href="labs/README.md">Exercícios práticos</a>
+<a class="link" href="tools/">Scripts do laboratório</a>
+</div>
+<p class="foot">WYZEN CYBER LAB · Aprender. Investigar. Proteger. Não são realizados testes automáticos contra sistemas externos.</p>
+</main></body></html>
