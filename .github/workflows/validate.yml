@@ -1,0 +1,29 @@
+name: Validate Cyber Lab
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Compile Python scripts
+        run: python -m compileall -q tools
+      - name: Check required files
+        run: |
+          test -f README.md
+          test -f index.html
+          test -f docs/FERRAMENTAS.md
+          test -f docs/REGRAS-DE-UTILIZACAO.md
+          test -f docs/ANDROID-TERMUX.md
+          test -f labs/README.md
+          test -f tools/file_hash.py
+          test -f tools/domain_recon.py
